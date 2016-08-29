@@ -7,7 +7,7 @@
 11:40-12:30| BTP100L | | | Newnham Campus | |
 12:35-13:25| BTP100L | | | | |
 13:30-14:20| Office Hours | | | | | 
-14:25-15:15| Office Hours | | Newnham Campus | | |
+14:25-15:15| Office Hours | | | | |
 15:20-16:10| BTP100L | | BTP100L | | BTP100 |
 16:15-17:05| BTP100L | | BTP100L | | BTP100 |
 17:10-18:00| | | | | |
